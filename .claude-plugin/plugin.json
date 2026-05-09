@@ -1,0 +1,49 @@
+{
+  "name": "ademicon-cartoon-pack",
+  "owner": {
+    "name": "Andrews Lacar",
+    "email": "andrews@ademicon-abv"
+  },
+  "metadata": {
+    "description": "Pacote complementar de Agent Skills para design cartoonizado, ilustracao SVG rica e motion design de alta fidelidade. Skills dos melhores do mundo: Anthropic (canvas/algorithmic/theme), Framer Motion, GSAP, Lottie, anime.js, React Spring. Para uso paralelo ao ademicon-skills (foundation/stack/language/documents/meta).",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ademicon-illustration",
+      "description": "Ilustracao SVG rica em detalhes, logos, art objects com filosofia de design (Polish poster, Brutalism, Le Corbusier).",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/canvas-design",
+        "./skills/algorithmic-art",
+        "./skills/svg-logo-designer",
+        "./skills/theme-factory"
+      ]
+    },
+    {
+      "name": "ademicon-motion",
+      "description": "Motion design e animacao web de alta fidelidade. Framer Motion, GSAP+ScrollTrigger, Lottie, anime.js, React Spring, scroll-reveal. Stack baseado em Emil Kowalski, Jakub Krehel, Jhey Tompkins.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/motion-framer",
+        "./skills/gsap-scrolltrigger",
+        "./skills/lottie-animations",
+        "./skills/animejs",
+        "./skills/react-spring-physics",
+        "./skills/scroll-reveal-libraries",
+        "./skills/wiggle-logo-animation"
+      ]
+    },
+    {
+      "name": "ademicon-styling",
+      "description": "Estilos visuais ricos: claymorphism, neumorphism, glassmorphism, brutalism. Para UI cartoon-adjacent.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/ui-styling"
+      ]
+    }
+  ]
+}
